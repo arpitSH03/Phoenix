@@ -1,5 +1,4 @@
-<img src="docs/Repo_Banner.png" alt="Phoenix Banner">
-<div align="center">
+
 
 **Maintained by Arpit ([@arpitSH03](https://github.com/arpitSH03))**
 
