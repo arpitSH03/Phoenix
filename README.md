@@ -3,14 +3,6 @@
 
 **Maintained by Arpit ([@arpitSH03](https://github.com/arpitSH03))**
 
-![License](https://img.shields.io/badge/License-MIT-blue)
-[![Arpit - Phoenix](https://img.shields.io/static/v1?label=Arpit&message=Phoenix&color=blue&logo=github)](https://github.com/arpitSH03/Phoenix)
-[![stars - Phoenix](https://img.shields.io/github/stars/arpitSH03/Phoenix?style=social)](https://github.com/arpitSH03/Phoenix/stars)
-[![forks - Phoenix](https://img.shields.io/github/forks/arpitSH03/Phoenix?style=social)](https://github.com/arpitSH03/Phoenix/forks)<br>
-[![issues - Phoenix](https://img.shields.io/github/issues/arpitSH03/Phoenix)](https://github.com/arpitSH03/Phoenix/issues)
-![Maintained - yes](https://img.shields.io/badge/Maintained-yes-green)
-![Contributions - welcome](https://img.shields.io/badge/Contributions-welcome-blueviolet)<br><br>
-[![Site](https://img.shields.io/badge/View_site-Phoenix-2ea44f?style=for-the-badge)](https://arpitSH03.github.io/Phoenix/)
 
 https://user-images.githubusercontent.com/27956426/204612842-0325db74-ab61-471d-9e5b-f29611b60089.mp4
 
